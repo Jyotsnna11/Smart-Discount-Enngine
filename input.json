@@ -1,0 +1,9 @@
+{
+  "siteKitty": 15000,
+  "salesAgents": [
+    {"id": "Agent01", "performanceScore": 95, "seniorityMonths": 24, "targetAchievedPercent": 90, "activeClients": 15,"confidenceScore" :21},
+    {"id": "Agent02", "performanceScore": 85, "seniorityMonths": 12, "targetAchievedPercent": 80, "activeClients": 10,"confidenceScore" :15},
+    {"id": "Agent03", "performanceScore": 75, "seniorityMonths": 6, "targetAchievedPercent": 70, "activeClients": 7,"confidenceScore" :20},
+    {"id": "Agent04", "performanceScore": 65, "seniorityMonths": 3, "targetAchievedPercent": 60, "activeClients": 5,"confidenceScore" :22}
+  ]
+}

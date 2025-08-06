@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "performance": 0.4,
+    "targets": 0.3,
+    "seniority": 0.15,
+    "clients": 0.15
+  },
+  "min_alloc": 500,
+  "max_alloc": 5000
+}

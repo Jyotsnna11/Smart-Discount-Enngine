@@ -1,0 +1,29 @@
+{
+  "allocations": [
+    {
+      "id": "Agent01",
+      "assignedDiscount": 7680,
+      "justification": "High performer"
+    },
+    {
+      "id": "Agent02",
+      "assignedDiscount": 4650,
+      "justification": "High performer"
+    },
+    {
+      "id": "Agent03",
+      "assignedDiscount": 2190,
+      "justification": "Moderate performer"
+    },
+    {
+      "id": "Agent04",
+      "assignedDiscount": 480,
+      "justification": "Moderate performer"
+    }
+  ],
+  "summary": {
+    "totalAllocated": 15000.0,
+    "remainingKitty": 0.0,
+    "agentCount": 4
+  }
+}
